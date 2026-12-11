@@ -67,12 +67,14 @@ namespace DashboardApi.Controllers
                             diferenciasData = diferenciasData,
                             mermasdata = mermasdata,
                             porcentajeTareas = porcentajeTareas,
-                            hitsventa = hitsventas
+                            hitsventa = hitsventas,
+                            TransCola = false
                         });
                     }
                     else 
-                    {
+                    {   
                         ReporteBono obj = System.Text.Json.JsonSerializer.Deserialize<ReporteBono>(reporte.Jdata);
+                        obj.TransCola = reporte.TransCola;
                         data.Add(obj);
                     }
                 
@@ -386,6 +388,7 @@ namespace DashboardApi.Controllers
         public PmermasModel mermasdata {  get; set; }
         public double porcentajeTareas {  get; set; } 
         public HitsdeVentasModel hitsventa {  get; set; }
+        public Boolean? TransCola { get; set; }
     }
     public class MatrizBono
     {

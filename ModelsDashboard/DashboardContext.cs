@@ -198,6 +198,8 @@ namespace DashboardApi.ModelsDashboard
                 entity.Property(e => e.Jdata).HasColumnName("JDATA");
 
                 entity.Property(e => e.Mes).HasColumnName("MES");
+
+                entity.Property(e => e.TransCola).HasColumnName("TRANS_COLA");
             });
 
             modelBuilder.Entity<Usuario>(entity =>

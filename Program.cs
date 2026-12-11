@@ -41,7 +41,7 @@ builder.Services.AddScoped<MailC>();
 builder.Services.AddScoped<Funciones>();
 builder.Services.AddScoped<FuncionesBonos>();
 
-//Configurar Quartz
+// Configurar Quartz
 builder.Services.AddQuartz(q =>
 {
     var jobKey = new JobKey("reportebonosjob");
@@ -49,7 +49,7 @@ builder.Services.AddQuartz(q =>
     q.AddTrigger(opts => opts
         .ForJob(jobKey)
         .WithIdentity("reportebonosjob-trigger")
-        .WithSchedule(CronScheduleBuilder.DailyAtHourAndMinute(3, 0))
+        .WithCronSchedule("0 0/20 6-8 * * ?") 
     );
 });
 
