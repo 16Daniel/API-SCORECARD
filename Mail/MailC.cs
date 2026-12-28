@@ -25,7 +25,7 @@ namespace DashboardApi.Mail
         {
             //// Configurar la información de la cuenta de Gmail
             string correoRemitente = "gilberto.r@operamx.com";
-            string contraseña = "yrhb lxno riph bdtc";
+            string contraseña = "aupy zagf stvz ucmu";
 
             //// Configurar la información de la cuenta de Gmail
             //string correoRemitente = "it_token@operamx.com";

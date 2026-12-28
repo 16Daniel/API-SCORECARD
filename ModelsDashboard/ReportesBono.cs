@@ -11,5 +11,6 @@ namespace DashboardApi.ModelsDashboard
         public string Jdata { get; set; } = null!;
         public int? Ids { get; set; }
         public DateTime? Fecha { get; set; }
+        public bool? TransCola { get; set; }
     }
 }

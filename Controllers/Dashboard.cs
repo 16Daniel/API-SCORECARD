@@ -105,6 +105,12 @@ namespace DashboardApi.Controllers
             cumplimientoesp = (double)100 / (double)daysInMonth;
             cumplimientoesp = cumplimientoesp * day;
 
+              if (DateTime.Now.Month == 12)
+                        {
+                            cumplimientoesp = (double)100 / 29;
+                            cumplimientoesp = cumplimientoesp * (day+1);
+
+                        }
             if (ventaSuc.meta == -1) { ventaSuc.proyeccion = 0; }
             else { ventaSuc.proyeccion = (ventaSuc.meta / (double)daysInMonth) * day; }
 
@@ -200,6 +206,13 @@ namespace DashboardApi.Controllers
                     {
                         cumplimientoesp = (double)100 / (double)daysInMonth;
                         cumplimientoesp = cumplimientoesp * day;
+
+                        if (DateTime.Now.Month == 12)
+                        {
+                            cumplimientoesp = (double)100 / 29;
+                            cumplimientoesp = cumplimientoesp * (day+1);
+
+                        }
 
                         if (ventaSuc.meta == -1) { ventaSuc.proyeccion = 0; }
                         else { ventaSuc.proyeccion = (ventaSuc.meta / (double)daysInMonth) * day; }
